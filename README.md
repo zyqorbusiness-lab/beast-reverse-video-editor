@@ -1,8 +1,12 @@
 # beast-reverse-video-editor
 
-A unified **video reverse-engineering + deterministic recreation** toolkit combining:
+A unified **video reverse-engineering + deterministic recreation** toolkit (40 skills + Python/FFmpeg tools) combining:
 - **`zyqorbusiness-lab/beast-video-editor`** (deterministic code-driven video editing, 10 craft skills, motion tracking, QA sheets, audio-onset sync)
 - **`JuneYaooo/rea-video`** (`rea_video/` forensics engine, `VIDEO.md` layered breakdown, shot classification: live/AI/3D/code, HTML/PDF reports)
+- **`kelano86/reverse-video` & `0xpratzyy/dissect`** (Zero-API-Key local teardown scripts & blueprints for Reels/Shorts/YouTube)
+- **`nexu-io/openmotion`** (editable HTML/GSAP motion-graphics & reverse-engineering docs/skills)
+- **`edenfunf/reelmimic`** (2D animation & style-cloning skills: `video-clone`, `anime-cel`, `crayon-storybook`, `painted-animation`, `paper-cutout`, `pixel-art`, `whiteboard`, `motion-doctrine`)
+- **`eynalliomer/vidbucks`** (Reference -> Remotion/HyperFrames + Local TTS + Side-by-Side QA skills)
 - **Lightweight Reverse-Engineering Tools** (`scene_detect.py`, `palette_extract.py`, `reverse_spec.py`, `rea_bridge.py`) for CPU-friendly shot/flash detection, hex palettes, and beat-sheet generation on Linux/Android.
 
 Built from real study, not theory: five top reels were deconstructed from

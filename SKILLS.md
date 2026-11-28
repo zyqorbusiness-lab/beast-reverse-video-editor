@@ -3,6 +3,10 @@
 | Skill | Use when | Grounded in |
 |---|---|---|
 | rea-video | Deep shot-level forensics (live/AI/3D/code), VIDEO.md & HTML report | JuneYaooo/rea-video |
+| reverse-video | Zero-API-key local teardown (strips, audio, style spec) | kelano86/reverse-video |
+| dissect | Zero-API-key blueprint teardown & plates | 0xpratzyy/dissect |
+| video-clone | 2D animation / motion graphics style cloning (+ anime-cel, pixel-art, whiteboard, etc.) | edenfunf/reelmimic |
+| vidbucks | Reference -> Remotion/HyperFrames + Local TTS + Side-by-Side QA | eynalliomer/vidbucks |
 | video-reverse-engineering | Auto-extracting shots, palettes, and beat sheets from a video | PySceneDetect + FFmpeg + frame-diff |
 | reference-deconstruction | A new edit has a reference video | all five studies |
 | colour-theory | Choosing palette/accents | barsol, edworld, yunsan, adito |
