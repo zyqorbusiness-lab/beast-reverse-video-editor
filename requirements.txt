@@ -1,0 +1,9 @@
+# Python deps for the tools (install: python3 -m pip install -r requirements.txt)
+# numpy  - tools/audio_events.py, tools/motion_measure.py, examples/promo-demo/make_audio.py
+# pillow - tools/motion_measure.py (imports PIL.Image)
+# scipy  - tools/motion_measure.py (imports scipy.signal.fftconvolve)
+# Optional (recommended for fast MP4 shot-boundary detection via PySceneDetect):
+# scenedetect>=0.6
+numpy>=1.24
+pillow>=10
+scipy>=1.10

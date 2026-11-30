@@ -1,0 +1,77 @@
+---
+name: captions
+description: Word-by-word animated captions for talking-head and voiceover clips - timing, emphasis words, pop animation, and placement. Use on any speech-driven footage.
+---
+
+# Captions
+
+Ground truth: `docs/reference-analysis/02-barsol-podcast-captions.md`.
+
+## Timing source
+
+Word timings come from a transcript with word-level timestamps (any local
+whisper build gives these). Never estimate by ear for the final pass; the
+ear pass is for choosing emphasis, not timing.
+
+## The pop
+
+- One word visible at a time (or the current phrase chunk of 2-4 words).
+- Entrance: scale 1.0 -> ~1.15 over ~4 frames @30fps, settle ~3 frames.
+- Active word is the largest, brightest element on screen during speech.
+
+## Emphasis words
+
+- Pick 1-3 per sentence maximum: the words that carry the point.
+- Style: accent colour + italic serif (or weight jump), held for exactly
+  the spoken duration of the word, then back to base style.
+- Hinglish/multilingual: emphasis works on romanised Hindi words the same
+  way. Keep one base font that covers all scripts used; do not mix fonts
+  mid-sentence.
+
+## Placement
+
+- Lower third, clear of platform UI (bottom ~25% is covered by reel
+  controls; keep captions in the 55-75% height band).
+- Never cover the speaker's mouth - captions under the chin line.
+
+## Discipline
+
+- Transitions happen on cuts, not on captions.
+- No glow on captions unless the accent system already uses glow
+  elsewhere; selective glow only.
+
+## Evidence from studies 06-22
+
+Measured in `docs/reference-analysis/06-22` (study number in brackets;
+"estimate" where the study marks it so). Words and numbers only - no
+reference media in this repo.
+
+- **Three-role colour rule.** White = connective words, one accent =
+  payload words, sometimes a script/serif third style for feeling words:
+  red payload on white connectives (07: `#C40000`-`#C90000`; 08: red +
+  teal reaction words), neon green/yellow/red script + condensed caps (09),
+  red hero words + thin handwritten accents (22), yellow keywords (15, 17).
+- **Sizes (% of frame height, estimates).** Connective words 3.5-5% (07,
+  08), 2-3% (09), 2.5-3.5% (13); payload words 10-40% (07 - IDEA/TIME
+  fill ~35-40%); normal per-word captions ~4% with hero words 8-12% (17);
+  tutorial body captions ~3-3.5% (11).
+- **Cadence.** Connective words land every 3-5 frames, payload words on
+  the stressed syllable (07). One word per 6-10 frames during speech, hero
+  words held 0.5-1.0s (17). Stacked phrases build ~1 word per 6-8 frames;
+  a CTA switches to one centred word every ~7-10 frames (16). Screen
+  captions one word per ~0.25-0.5s (15). Type-on ~1 letter per frame
+  (10). Caption blocks hold ~1.2-2.5s with the payload word landing
+  ~0.3-0.5s after the block starts (09). Barsol pitch reels: 1-3 words per
+  beat, behind-subject words hold 0.7-1.4s (13).
+- **Placement.** Per-word captions centred at ~42-50% of frame height
+  (chest/table line), not lower third (17); tutorial captions at ~62%
+  down the frame (11).
+- **Two-tier system** for long VO: small bottom-centre italic subtitle
+  track (cap height ~1/45 of frame height) + designed keywords at
+  ~1/8-1/6 of frame height (18).
+- **Caption-free stretches are allowed.** Longest caption-free stretch
+  ~6.1s in a talking-head tutorial; energy comes from ~2-3 caption pops
+  per second in captioned stretches instead (21).
+- **Glow is a system choice.** Glow captions appear where the whole reel
+  uses glow (09, 15, 17, 21) - consistent with the selective-glow rule
+  above.
