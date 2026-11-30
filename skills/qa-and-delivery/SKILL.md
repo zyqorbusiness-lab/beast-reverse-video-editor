@@ -36,3 +36,26 @@ description: Verify an edit before delivery - contact-sheet QA, side-by-side ref
 - [ ] Asset ledger complete (asset-sourcing)
 - [ ] Export settings per deterministic-render
 - [ ] Delivery note: what was verified, what was not, known limitations
+
+## Quality bar (owner's standing rule)
+
+Nothing ships unless all of these pass. Full statement: README "Quality bar".
+
+- [ ] **Looks fully human-made** - nobody could tell it's AI. Check on the
+  QA sheets for template tells: one transition length repeated everywhere,
+  metronome cuts, identical caption pops, clean digital flash frames.
+- [ ] **Native 4K** - 3840x2160 (16:9) or 2160x3840 (9:16) rendered
+  natively; no upscaled plates, mattes, overlays or footage (check source
+  resolutions in the asset ledger / sources list).
+- [ ] **4K master encoded** with `PRESET=4k-h264|4k-h265|4k-prores tools/encode.sh <workspace> <out> [fps] [audio.wav]` - 4k-h264 (libx264 High 10, CRF 14, aac 320k), 4k-h265 (libx265 Main 10, CRF 14, hvc1, aac 320k), 4k-prores (ProRes 422 HQ, 24-bit PCM, `.mov` master). The 4k-* presets refuse sub-4K frames; `ALLOW_SUB4K=1` is for drafts only.
+- [ ] **Organic timing** - holds, transition lengths and caption cadence
+  vary within the measured ranges (each skill's "Evidence from studies
+  06-22", `skills/transitions-and-wrappers`).
+- [ ] **Real motion blur** on fast moves (2x-fps + `BLEND=1`, or
+  velocity-derived directional blur), never a uniform gaussian.
+- [ ] **Grain/texture** present through graphics and flash frames.
+- [ ] **Varied shot lengths** - fast runs and deliberate long holds.
+- [ ] **Side-by-side vs the reference** viewed (`tools/side_by_side.sh`,
+  `tools/qa_sheets.sh`), transition lengths checked frame by frame.
+- [ ] **Sources list complete** (URL + licence per asset; copyrighted songs
+  flagged before any public/client post) - see `skills/asset-sourcing`.

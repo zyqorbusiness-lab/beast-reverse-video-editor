@@ -13,6 +13,7 @@
 | kinetic-typography | Text-led sequences, title cards | metros |
 | captions | Speech-driven footage | barsol |
 | motion-graphics | Overlays, wrappers, UI animation, card cascades | barsol, yunsan, adito |
+| transitions-and-wrappers | Any cut beyond a hard cut (flash family, whip/blur, pixel/mosaic, letterbox, ink/flame/page, match cuts, accelerating montage) and portfolio wrappers (Source vs Signature, Before/After) | studies 06-22 (measured frame counts) |
 | audio-sync | Snapping cuts/text to the track | all five (onset data) |
 | edit-planning | Project start: beat sheet + storyboard | edworld, yunsan, metros, adito |
 | asset-sourcing | Any external music/SFX/font/image | owner's licence rules |

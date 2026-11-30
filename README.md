@@ -1,7 +1,7 @@
 # beast-reverse-video-editor
 
-A unified **video reverse-engineering + deterministic recreation** toolkit (40 skills + Python/FFmpeg tools) combining:
-- **`zyqorbusiness-lab/beast-video-editor`** (deterministic code-driven video editing, 10 craft skills, motion tracking, QA sheets, audio-onset sync)
+A unified **video reverse-engineering + deterministic recreation** toolkit (41 skills + Python/FFmpeg tools) combining:
+- **`zyqorbusiness-lab/beast-video-editor`** (deterministic code-driven video editing, 11 craft skills, motion tracking, QA sheets, audio-onset sync)
 - **`JuneYaooo/rea-video`** (`rea_video/` forensics engine, `VIDEO.md` layered breakdown, shot classification: live/AI/3D/code, HTML/PDF reports)
 - **`kelano86/reverse-video` & `0xpratzyy/dissect`** (Zero-API-Key local teardown scripts & blueprints for Reels/Shorts/YouTube)
 - **`nexu-io/openmotion`** (editable HTML/GSAP motion-graphics & reverse-engineering docs/skills)
@@ -9,16 +9,21 @@ A unified **video reverse-engineering + deterministic recreation** toolkit (40 s
 - **`eynalliomer/vidbucks`** (Reference -> Remotion/HyperFrames + Local TTS + Side-by-Side QA skills)
 - **Lightweight Reverse-Engineering Tools** (`scene_detect.py`, `palette_extract.py`, `reverse_spec.py`, `rea_bridge.py`) for CPU-friendly shot/flash detection, hex palettes, and beat-sheet generation on Linux/Android.
 
-Built from real study, not theory: five top reels were deconstructed from
+Built from real study, not theory: 22 reels were deconstructed from
 native-fps frame extractions (no skipped or duplicated frames) and every
-skill cites its evidence. Per-reel extraction counts and viewing status:
-`docs/reference-analysis/00-overview.md`.
+skill cites its evidence - studies 01-05 from the owner's edit-reference-kit
+v1.0, studies 06-22 from the owner's Instagram "edit reference" saved
+collection. Per-reel extraction counts and viewing status:
+`docs/reference-analysis/00-overview.md`. Which style fits which video:
+`docs/reference-analysis/WHEN-TO-USE.md`. Instagram links for every
+studied reel (creator handle + reel URL table):
+`docs/reference-analysis/README.md`.
 
 ## What's inside
 
-- `skills/` - ten craft skills (deconstruction, colour, kinetic type,
-  captions, motion graphics, audio sync, planning, asset sourcing,
-  deterministic render, QA). Each has triggers, measured numbers, and
+- `skills/` - eleven craft skills (deconstruction, colour, kinetic type,
+  captions, motion graphics, transitions & wrappers, audio sync, planning,
+  asset sourcing, deterministic render, QA). Each has triggers, measured numbers, and
   rules. Index: `SKILLS.md`.
 - `tools/` - runnable scripts: preflight checks, labeled frame extraction,
   audio onset detection, motion measurement (template tracking + easing
@@ -31,6 +36,9 @@ skill cites its evidence. Per-reel extraction counts and viewing status:
   within +/-1 frame. Renders to a real MP4 with sound.
 - `examples/reference-study/` - the frame-level studies that ground the
   skills (words and numbers only - no reference footage).
+- `docs/reference-analysis/` - all 22 reel studies, `00-overview.md`
+  (01-05 and 06-22 tables), `WHEN-TO-USE.md` (style -> video-type guide)
+  and `README.md` (Instagram reel links table).
 - `docs/` - WORKFLOW (the end-to-end process), LICENSING (analysis vs
   redistribution), TESTING (what is verified and what is not).
 
@@ -52,6 +60,9 @@ tools/reverse_spec.py /tmp/study/reel          # unified reverse_spec.json + bea
 
 # Encode frames + mixed audio into the delivery MP4:
 tools/encode.sh recreate_workspace delivery.mp4 30 recreate_workspace/assets/mixed_audio.wav
+# 4K delivery masters (frames must already be native 3840x2160 / 2160x3840):
+PRESET=4k-prores tools/encode.sh recreate_workspace master.mov 30 recreate_workspace/assets/mixed_audio.wav
+PRESET=4k-h265   tools/encode.sh recreate_workspace delivery_4k.mp4 30 recreate_workspace/assets/mixed_audio.wav
 
 # After rendering your recreation, build side-by-side QA sheets:
 tools/qa_sheets.sh path/to/recreation.mp4 /tmp/study/reel
@@ -62,6 +73,43 @@ tools/side_by_side.sh /tmp/study/reel/ref_frames recreate_workspace/render_frame
 # Build the demo
 cd examples/kinetic-demo && npm install && npm run render
 ```
+
+## Quality bar
+
+The owner's standing rule for every edit built with this toolkit:
+
+- **Fully human-made look.** Every edit must look like a skilled human
+  editor made it - nobody should be able to tell it's AI. No template
+  feel, no one preset repeated across the reel.
+- **Native 4K, never upscaled.** Render natively at 3840x2160 (16:9) or
+  2160x3840 (9:16). Plates, mattes, overlays and type are built at that
+  resolution; a 1080p asset scaled up to 4K is a fail.
+- **4K masters via `tools/encode.sh`:** `PRESET=4k-h264` (libx264 High 10,
+  CRF 14, aac 320k), `PRESET=4k-h265` (libx265 Main 10, CRF 14, hvc1,
+  aac 320k) or `PRESET=4k-prores` (ProRes 422 HQ, 24-bit PCM, `.mov`
+  master). The 4k-* presets refuse sub-4K frames (`ALLOW_SUB4K=1` is for
+  drafts only, never delivery).
+- **Organic timing.** Hold lengths, transition lengths and caption cadence
+  vary with the content (see the measured ranges in
+  `skills/transitions-and-wrappers` and each skill's "Evidence from
+  studies 06-22"); no metronome cutting.
+- **Real motion blur** (2x-fps render + `BLEND=1`, or velocity-derived
+  directional blur), never a uniform gaussian.
+- **Grain/texture** carried through graphics and flash frames so nothing
+  reads as clean digital output.
+- **Varied shot lengths** - fast runs followed by deliberate long holds,
+  as the studies measure.
+- **Side-by-side QA vs the reference** (`tools/side_by_side.sh`,
+  `tools/qa_sheets.sh`) before anything ships - see
+  `skills/qa-and-delivery`.
+
+## Sourcing (owner's workflow)
+
+References first: 5-10 Pinterest references before any edit/motion work.
+Assets Pinterest-first, SFX from Pinterest / SFX sites / the owner's saved
+lists and resource doc, music picked to fit the mood and cut rhythm,
+always the highest-quality file, and a sources list per project. Full
+rules: "Owner's sourcing workflow" in `skills/asset-sourcing/SKILL.md`.
 
 ## The loop
 

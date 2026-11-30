@@ -49,3 +49,34 @@ Never recreate from vibes. Measure first, then build.
   or audio. Attribution = creator handle + reel URL.
 - "Recreated the reference exactly" is a false claim. Say which techniques
   were reproduced and how they were verified.
+
+## Evidence from studies 06-22
+
+Measured in `docs/reference-analysis/06-22` (study number in brackets;
+"estimate" where the study marks it so). Words and numbers only - no
+reference media in this repo.
+
+- **Scene detect at threshold 0.3 undercounts designed-plate edits and
+  1-2 frame flashes.** Measured gaps between the 0.3 detector and the
+  sheet count: 07 ~19 shots vs 14 detected; 08 ~23 vs 10 (28 hits at
+  0.12); 18 ~50 plates vs 32 after merging; 19 ~14 beats vs 5 shots; 20
+  ~38 vs 21 hits; 11 ~23-24 sections vs 16 (soft wipes evade 0.3); 14
+  ~13 vs 9 (band-to-band and match cuts missed); 22 missed the 17.93 cut
+  and the end-card dissolve.
+- **It also over-counts.** Strobe frames register as shots (09: 4 hits, 2
+  of them strobe frames); multi-frame transitions double-fire (06: 21 raw
+  -> 17 cuts after merging; 16: 41 raw -> 25 cuts after merging light-leak
+  doubles; 12/13: 28 hits include transition frames).
+- **Wrappers hide inner cuts entirely.** Full-frame detection saw 2 cuts
+  in 10 (15 crop-to-card hits, ~12 inner shots) and an empty cuts.txt in
+  21 (~13-15 shots inside the After panel).
+- **Rule: count shots from contact sheets or crop-to-panel detection.**
+  Treat the 0.3 figure as a lower bound, re-run at ~0.12 on dark footage
+  (07, 08), crop to the card/panel before detection when a wrapper is
+  present (10, 21), merge doubles from multi-frame transitions, then
+  confirm every cut and every 1-3 frame flash on native-fps strips. Report
+  the sheet count with the detector figure in brackets, as
+  `00-overview.md` does.
+- **Downloaded formats lie.** Several 06-22 files are 4:3 or 16:9
+  re-encodes of vertical uploads (00-overview), so pixel sizes are
+  relative - measure sizes as % of frame height.
