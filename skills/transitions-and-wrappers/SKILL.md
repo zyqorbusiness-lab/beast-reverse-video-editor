@@ -13,7 +13,7 @@ triggers:
 
 # Transitions and wrappers
 
-Ground truth: `docs/reference-analysis/06`-`22` (numbers below cite the
+Measured examples (recipes are examples, not defaults; apply one only if it matches the chosen Instagram reference, else measure the reference): `docs/reference-analysis/06`-`22` (numbers below cite the
 study number in brackets, e.g. "(12)" = study 12). The wrapper family
 extends `04` (yunsan). Frames are at the reference's native fps - always
 state the fps with a frame count; "2 frames" means 83ms at 24fps but 67ms

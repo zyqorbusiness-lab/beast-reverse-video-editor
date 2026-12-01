@@ -55,9 +55,12 @@ appearing) works well.
   differs. Judge on headphones (or a quiet room) and adjust until it
   sounds right.
 - The voiceover is never overpowered: BGM should be felt, with the
-  viewer's focus fully on the dialogue. Same for SFX.
-- **Duck with keyframes:** raise BGM gradually in dialogue-free visual
-  stretches, drop it the moment dialogue returns. Same for SFX.
+  viewer's focus fully on the dialogue. (Source video advice for BGM.)
+- **Duck BGM with keyframes** (source video advice): raise BGM gradually
+  in dialogue-free visual stretches, drop it the moment dialogue returns.
+- *Not from the source video (our own extension, check against the
+  Instagram reference):* keep SFX under the voiceover too; the video
+  gave ducking advice for BGM only.
 - **Mute BGM momentarily** at an emphasis moment (key line, reveal).
   Proven combo: a riser peaking exactly where the key line starts + the
   music cutting out at the same point.

@@ -63,7 +63,9 @@ reference media in this repo.
 - **End cards vary with the job:** ~0.75s when the video ends on the line
   (16), ~1.2s CTA (07), ~2.9-3.2s logo holds (12, 13), ~4.9s (22), ~7.25s
   when it doubles as a loop gap (19).
-- **Sourcing comes before the storyboard:** collect 5-10 Pinterest
-  references first (owner's rule - see "Owner's sourcing workflow" in
-  `skills/asset-sourcing/SKILL.md`), and pick the music before locking
-  the cut budget so cuts can follow its onsets.
+- **Look comes from the fixed Instagram reference, before the
+  storyboard:** edit look/style (captions, colours, transitions, SFX
+  feel) follows only the owner's fixed Instagram reference for this edit.
+  If none is fixed, ask the owner first - no Pinterest or other fallback
+  for look. Pick the music before locking the cut budget so cuts can
+  follow its onsets (see `skills/asset-sourcing/SKILL.md`).

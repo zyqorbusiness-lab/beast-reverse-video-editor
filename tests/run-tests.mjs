@@ -167,6 +167,34 @@ execFileSync('bash', ['tools/side_by_side.sh',
 check('side_by_side.sh honors tile arg (2x3 -> 8 sheets from 48 pairs)',
   readdirSync(join(tw, 'sbs-tile', 'sheets')).filter(f => f.endsWith('.png')).length === 8);
 
+
+// 4b. Instagram-only look rule, no-purple captions, SFX-ducking label
+const rd = f => readFileSync(f, 'utf8');
+for (const f of ['skills/asset-sourcing/SKILL.md', 'skills/edit-planning/SKILL.md', 'docs/WORKFLOW.md', 'README.md']) {
+  const lines = rd(f).split('\n');
+  const bad = lines.filter(l => /pinterest/i.test(l) &&
+    !/\b(no|not|never|don't|do not)\b/i.test(l) && !/ask/i.test(l));
+  check(`${f}: Pinterest never a look-reference source`, bad.length === 0);
+  check(`${f}: no "5-10 Pinterest" references mandate`, !/5-10\s+Pinterest/i.test(rd(f)));
+}
+check('asset-sourcing: look comes only from fixed Instagram reference',
+  /only from the owner's fixed Instagram\s+reference/i.test(rd('skills/asset-sourcing/SKILL.md')));
+check('edit-planning: asks owner when no Instagram reference fixed',
+  /fixed Instagram reference/.test(rd('skills/edit-planning/SKILL.md')) && /ask the owner first/.test(rd('skills/edit-planning/SKILL.md')));
+const cap = rd('skills/captions/SKILL.md');
+check('captions: no fixed "Ground truth" style (barsol)', !/Ground truth/i.test(cap));
+check('captions: bans default purple / invented style', /never\s+default to purple/i.test(cap) && /never\s+invent a caption style/i.test(cap));
+check('captions: no hardcoded purple/violet colour value', !/(purple|violet)\s*[`(]?#|#(8|9|a|b)[0-9a-f]{2}[0-9a-f]?[0-9a-f]{2}ff/i.test(cap));
+check('captions: no fixed serif/italic emphasis default', !/accent colour \+ italic serif/i.test(cap));
+check('captions: placement measured from reference', /Placement band comes from the chosen reference/.test(cap));
+check('captions: studies are examples only', /examples only/i.test(cap));
+check('transitions: recipes are examples, not defaults', /examples, not defaults/i.test(rd('skills/transitions-and-wrappers/SKILL.md')));
+const colour = rd('skills/colour-theory/SKILL.md');
+check('colour-theory: accents are measured examples', /measured examples/i.test(colour));
+const sd = rd('skills/sound-design/SKILL.md');
+check('sound-design: no unsupported "Same for SFX" ducking claim', !/Same for SFX/i.test(sd));
+check('sound-design: SFX ducking labelled as not from source video', /Not from the source video/.test(sd));
+
 // 5. No reference footage committed anywhere in the tree
 // mixed_audio.wav is a regenerable synthesized artifact (gitignored), not
 // committed content - exclude it from the no-binaries check.

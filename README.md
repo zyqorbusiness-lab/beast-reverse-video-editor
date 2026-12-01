@@ -114,9 +114,9 @@ The owner's standing rule for every edit built with this toolkit:
 
 ## Sourcing (owner's workflow)
 
-References first: 5-10 Pinterest references before any edit/motion work.
-Assets Pinterest-first, SFX from Pinterest / SFX sites / the owner's saved
-lists and resource doc, music picked to fit the mood and cut rhythm,
+Look/style reference: only the owner's fixed Instagram reference (ask if
+none is fixed; no Pinterest fallback). Assets from licensed sources, SFX
+from SFX sites / the owner's saved lists and resource doc, music picked to fit the mood and cut rhythm,
 always the highest-quality file, and a sources list per project. Full
 rules: "Owner's sourcing workflow" in `skills/asset-sourcing/SKILL.md`.
 

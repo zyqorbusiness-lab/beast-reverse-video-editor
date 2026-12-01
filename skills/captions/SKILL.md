@@ -5,7 +5,9 @@ description: Word-by-word animated captions for talking-head and voiceover clips
 
 # Captions
 
-Ground truth: `docs/reference-analysis/02-barsol-podcast-captions.md`.
+Measurement source: the Instagram reference chosen for this edit. The
+studies in `docs/reference-analysis/` (e.g. `02-barsol-podcast-captions.md`)
+are measured examples of how to measure, not a fixed style to copy.
 
 ## Strict rule (owner, 2026-12-01)
 
@@ -26,13 +28,17 @@ ear pass is for choosing emphasis, not timing.
 ## The pop
 
 - One word visible at a time (or the current phrase chunk of 2-4 words).
-- Entrance: scale 1.0 -> ~1.15 over ~4 frames @30fps, settle ~3 frames.
-- Active word is the largest, brightest element on screen during speech.
+- Entrance, size and settle timing: measure from the chosen reference
+  (frame-step its pops). Starting point only if the reference shows a pop:
+  scale ~1.0 -> ~1.15 over ~4 frames @30fps.
+- Whichever word the reference treats as active is its largest, brightest
+  element; follow the reference.
 
 ## Emphasis words
 
 - Pick 1-3 per sentence maximum: the words that carry the point.
-- Style: accent colour + italic serif (or weight jump), held for exactly
+- Style: whatever the reference does for emphasis (accent colour, weight
+  jump, italic or serif only if the reference shows it), held for exactly
   the spoken duration of the word, then back to base style.
 - Hinglish/multilingual: emphasis works on romanised Hindi words the same
   way. Keep one base font that covers all scripts used; do not mix fonts
@@ -40,9 +46,10 @@ ear pass is for choosing emphasis, not timing.
 
 ## Placement
 
-- Lower third, clear of platform UI (bottom ~25% is covered by reel
-  controls; keep captions in the 55-75% height band).
-- Never cover the speaker's mouth - captions under the chin line.
+- Placement band comes from the chosen reference, measured as % of frame
+  height. Keep clear of platform UI (bottom ~25% is covered by reel
+  controls) unless the reference measurably differs and still reads.
+- Never cover the speaker's mouth.
 
 ## Discipline
 
@@ -50,7 +57,11 @@ ear pass is for choosing emphasis, not timing.
 - No glow on captions unless the accent system already uses glow
   elsewhere; selective glow only.
 
-## Evidence from studies 06-22
+## Evidence from studies 06-22 (examples only)
+
+These are measured examples from other reels. Apply a number or recipe
+only if the chosen Instagram reference matches it; otherwise measure the
+reference and ignore it.
 
 Measured in `docs/reference-analysis/06-22` (study number in brackets;
 "estimate" where the study marks it so). Words and numbers only - no

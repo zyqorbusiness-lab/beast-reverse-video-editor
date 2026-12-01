@@ -1,3 +1,5 @@
+> Historical note (2026-12-01): not a look-reference source. Edit look/style comes only from the owner's fixed Instagram reference.
+
 # Pinterest inspiration board (research pass 2026-11-19)
 
 Method: live Pinterest research on the owner's signed-in session

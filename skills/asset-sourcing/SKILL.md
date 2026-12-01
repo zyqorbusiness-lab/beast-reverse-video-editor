@@ -1,15 +1,17 @@
 ---
 name: asset-sourcing
-description: Source music, SFX, fonts, images and inspiration boards legally and free - Pinterest-first for references, licensed-only for anything that ships. Use whenever an edit needs an external asset.
+description: Source music, SFX, fonts and images legally and free, licensed-only for anything that ships. Edit look/style references come only from the owner's fixed Instagram reference, never from Pinterest. Use whenever an edit needs an external asset.
 ---
 
 # Asset sourcing
 
 ## Two categories, two rulesets
 
-**Inspiration/reference** (Pinterest boards, other creators' reels): study
-freely, never ship. The owner's Pinterest (@zyqorbusiness) is the first
-stop for look references - build a board per project, then close it.
+**Inspiration/reference** (the owner's fixed Instagram reference reel):
+study freely, never ship. The edit's look/style (captions, colours,
+transitions, SFX feel) is taken ONLY from the owner's fixed Instagram
+reference for that edit. No Pinterest boards or other sites as a look
+fallback; if no Instagram reference is fixed, ask the owner first.
 Reference frames never enter the deliverable or the repo.
 
 **Shippable assets** (music, SFX, fonts, stock): only sources with a
@@ -55,16 +57,17 @@ of the licence rules above - the ledger and red flags still apply to
 anything that ships.
 
 **References**
-- Always take **5-10 Pinterest references first** for any edit or motion
-  work, before planning (`skills/edit-planning`). More references can come
-  from Pinterest at any point in the project.
+- Look/style reference = the owner's fixed Instagram reference only
+  (`skills/edit-planning`). Do not collect Pinterest references for look
+  and do not use Pinterest as a fallback. Ask the owner if none is fixed.
 
-**Assets** (images, textures, overlays, stickers, backgrounds)
-- **Pinterest first.** If Pinterest doesn't have it, any website found via
-  Chrome / web search.
+**Assets** (images, textures, overlays, stickers, backgrounds - not look
+references)
+- Any licensed source found via Chrome / web search from the approved
+  list above; never take look/style from them.
 
 **Sound effects**
-- Pinterest; any SFX website; the SFX websites the owner has saved on his
+- Any SFX website; the SFX websites the owner has saved on his
   Instagram; public Google Drive SFX packs found via Chrome; and the
   owner's own SFX resource doc:
   https://docs.google.com/document/d/1C329Hpm9kz2fyxa56MWfhynxvEDKt-BQIyuF00zwpIQ/edit
