@@ -245,3 +245,12 @@ colour #FCF226-ish, glow 8-12px (estimate).
 - `reference-deconstruction` / `video-reverse-engineering` - several
   scene-cut detections here are flash frames, not shots.
 - `qa-and-delivery` - 4:3 file vs vertical delivery check.
+
+## Spot-check verification (2026-12-01, 30fps extraction)
+
+Re-checked the 10.43s transition (f312-317, seq_z15_check.jpg): claim
+holds - f314 is the bright frame with radial blur, f315 the negative
+frame with radial blur, scene resumes f316. Additional observation: the
+caption ("This") PERSISTS through the flash and reads as a doubled ghost
+("Thi sis") on the flash frames themselves - captions are not hidden
+during the 2-frame invert, they ride it.

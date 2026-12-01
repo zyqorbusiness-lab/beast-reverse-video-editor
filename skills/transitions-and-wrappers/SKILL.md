@@ -69,6 +69,11 @@ video). This skill is the how.
 | Glitch + ink, milky dip | 2 fr | 24 | 18 |
 | White/ink cluster | 4 fr | 24 | 18 |
 | Card pop | 1 white frame on entry | 30 | 13 |
+| Rounded-rect silhouette chain | 1 fr black + 2-4 fr rounded-rect bloom + 2-4 fr white-silhouette hold | 30 | 13 |
+| Photo-swap flash | 1 fr solid-white rounded square between photos | 30 | 13 |
+| Glass-block wipe, glow edges | 6-7 fr to full cover, blocks slide down-left | 30 | 11 |
+| 3-shot alternation pulse | 1 fr per shot, 3 shots | 30 | 01 |
+| Red wash flash | 1 fr full red wash over panel | 30 | 21 |
 | Whip | 2-5 fr | 30 | 13 |
 | Whip (directional blur) | 2-3 fr | 30 | 10 |
 | Whip | 2 fr | 30 | 22 |

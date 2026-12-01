@@ -127,7 +127,9 @@ do not apply one pop to every word.
   handwritten/italic script (`#FCECE2`, ~3-4% frame height) sit around the
   hero word - intro phrase above-left, tail phrase below-right, overlapping
   the hero's bounds - and appear 2-4 frames AFTER the hero lands. Hero
-  first, grammar second.
+  first, grammar second. Satellites also build LETTER-BY-LETTER at ~1
+  letter/frame, not as a scale/fade pop (measured on "3 different",
+  f535-548 in 02's reel).
 - **Per-role styling within one composition (02, 09, 17).** A single beat
   mixes: ultra-condensed caps hero (60-86% frame width, scales to own its
   line), small bold caps connectives, script/neon accent words. One font
@@ -150,3 +152,21 @@ johnbucog red `#A40005`/`#B10003` (07, 08); zache yellow `#FAFA0C` (16);
 imzache yellow `#FAEC0B`, deep gold `#F5CE0E` (17); motionmix green
 `#61EA51` (09); faisalintech lime `#A0FF58` (06); varculin green `#7AE926`
 (11). Satellite cream `#FCECE2` (02).
+
+Additional measurements (2026-12-01, second pass):
+
+- **In-chunk swaps are hard cuts (02, 13).** A caption holds perfectly
+  static, then the next caption appears on the next frame. No fade-out,
+  no slide-out. Fades between in-chunk captions are a generic tell.
+- **Four-style compositions (13).** One beat can mix tiny cream script
+  satellites + red script on an arc + small white bold sans + red
+  ultra-condensed hero + white serif italic caps, each word hunting its
+  own gap around the subject (f281, study 13). Scattered placement, not
+  a centered stack (also 22: "Nobody / care / about your logo" spread
+  across the frame).
+- **Numeral display cards (22).** Big numbers get their own solid-accent
+  card ("1,000 / 10,000" on solid red, f216), separate from the
+  talking-head caption system.
+- **Persistent brand element (04, 19, 21, 22).** Every reel parks one
+  constant element across all beats - footer CTA (21), mascot + title
+  (04), end card held ~7s (19). Captions change; the brand layer doesn't.
