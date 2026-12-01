@@ -229,3 +229,26 @@ with animated radius.
   and sub-frame motion blur.
 - `colour-theory` - Instagram gradient as the only accent on neutral grey.
 - `qa-and-delivery` - legibility of small UI text at phone size.
+
+## Frame-stepped measurements (2026-12-01, 30fps extraction, 1167 frames)
+
+UI-concept reel: the "footage" is Figma-style mockups. Text moments from
+the 24-point survey (frame = first seen; survey step 48f):
+- f48 IG post mockup with circled "Save" annotation (red hand-drawn
+  circle + arrow)
+- f96 "And just like that ..." small white sans, centered, dark card
+- f144 giant blurred "YOU" gradient display type bleeding off frame
+- f192 "COLLECTION" black ultra-bold sans on white
+- f240-336 "Instagram had Save Reminders?" + Reminder settings card mockup
+- f384 "Instagram's gonna" + pink pill sticker
+- f432-528 double IG logo mockups, "his Button" green headline
+- f576 AE screen recording (curves panel) - real tooling shown
+- f624-720 film-still section with small white caption "what photo of
+  her?" bottom-center, static
+- f864-912 "imher_" profile mockup with yellow "Forever" script
+- f960-1104 end card: "MADE BY A HUMAN" white small-caps on black +
+  "An unofficial concept for Instagram" microcopy, held ~7s (long hold
+  = the point of the joke)
+Type never animates letter-by-letter; entries are simple fades or hard
+cuts inside the UI mockups. The polish is in the mockup motion
+(3D tilts, parallax), not the type.

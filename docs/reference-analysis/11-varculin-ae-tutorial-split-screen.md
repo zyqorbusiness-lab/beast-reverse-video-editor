@@ -209,3 +209,19 @@ collage and only shown fully at 80.3s.
 - `captions` (karaoke-dim word captions)
 - `colour-theory` (monochrome TH vs purple/magenta/green graphics)
 - `edit-planning` (step structure), `deterministic-render`, `qa-and-delivery`
+
+## Frame-stepped measurements (2026-12-01, 30fps extraction)
+
+Talking-head caption style (f355-363 stretch): white bold sans, lowercase,
+lower-center (~78% frame height), 1-3 words per card ("banate hai"),
+static hold, hard swaps.
+
+Section transition into the step cards (measured f360-366, sequence sheet
+seq_varculin_step.jpg): a diagonal wipe of dark translucent glass blocks
+sliding down-left with glowing mint-green edges; full cover in ~6-7
+frames @30fps. This is the reel's signature cut - every step card and the
+screen-recordings enter through this wipe, not a plain cut.
+
+Step card composition (from the earlier frame-stepped deep dive): script
+keyword + large outlined numeral + glow sans label, neon green accent
+(sampled #7AE926) on a branded white/lilac background.

@@ -56,3 +56,23 @@ which makes it the export-format contrast case.
 patterns; `skills/deterministic-render/SKILL.md` uses this reel to argue
 why 3D-look moments should be faked with 2.5D layering (parallax, scale,
 blur) when the toolchain must stay free and CPU-only.
+
+## Text-card measurements (2026-12-01, 24fps reel, 30fps extraction duplicates frames)
+
+3D pastel product ad; text is small, centered, on clean card backgrounds,
+always paired with a cursor icon or soft 3D element. Card list from the
+24-point survey (frame = first seen; reel is 24fps so extraction frames
+duplicate - divide by 1.25 for native):
+- f102 "It's Deciding" - pink/red small sans on white
+- f238 "What If I Told You" - black sans on white, cursor arrow
+- f272 "Shopping" - pink sans on white
+- f306 "Shouldn't Feel Over..." - pink sans on pink
+- f374 "Bundance" logo lockup on white
+- f442-476 search-UI mockups ("get headphones", "Best quality budget
+  headphones") with cursor, pink 3D hand
+- f680-748 white flash transitions between room scenes
+- f748 "Get Smarter Deals" - white on purple gradient
+- f782 "Bundance" logo end card on white
+Text entries are simple fades/pops (no letter builds observed in survey);
+the craft is in the 3D scene work, not the type animation. Card holds
+range ~1-3s (survey-step bounds, not per-card measured).

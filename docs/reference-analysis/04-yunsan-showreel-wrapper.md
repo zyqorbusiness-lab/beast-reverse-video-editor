@@ -49,3 +49,21 @@ wrapper is the lesson: the same footage would feel disposable without it.
 Packaging is a skill. `skills/motion-graphics/SKILL.md` includes the
 branded-wrapper pattern (background, window, header sticker, progress
 element, end card) as a reusable composition.
+
+## Layout measurements (2026-12-01, 60fps reel, 30fps extraction, 537 frames)
+
+Constant wrapper layout (1080x1920): pink radial-burst background; panda
+mascot peeking over the top; "SHOWREEL" in a heavy pink display font with
+dark outline across the upper ~15%; center video window roughly full-width
+middle band (~45% of frame height); tablet mockup at the bottom showing a
+colourful editing-timeline screen recording; "YUNSAN STUDIO" tag under it.
+
+Timeline from the 24-point survey (frame = first seen): center video
+cycles client clips (fashion closeups f0, neon-sign talking head f22-44,
+pink candy 3D f66, "WE ARE" burger 3D type f88, fast-food 3D scene
+f110-132, knife/food macro f154). Talking-head-in-car section f176-506
+with subscribe-bar sticker overlays; pink balloon 3D caption "24 HOURS"
+appears f220 (~7.3s, held a few frames - survey step 22f bounds it).
+"SHOWREEL" title briefly glitches off-axis at f484. End card f484-506:
+"REACH US" black display type + social icons row + studio.yunsan@gmail.com
+with cat emoji bullet, held to the end (>= 22f, survey bound).

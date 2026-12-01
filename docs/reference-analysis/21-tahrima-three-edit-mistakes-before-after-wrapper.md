@@ -222,3 +222,28 @@ technique to copy for retention.
 - `reference-deconstruction` - detector misses cuts inside a static
   wrapper; crop before scene detection.
 - `qa-and-delivery` - showreel/before-after wrapper as a deliverable.
+
+## Frame-stepped measurements (2026-12-01, 29.97fps reel, 30fps extraction)
+
+Constant wrapper (1080x1920): deep purple background, Before/After phone
+mockups side by side (Before = desaturated smaller, tilted left; After =
+full colour, larger), "TAHRIMA" + "DM me if you need an editor" footer
+static on every frame (whole reel - a persistent CTA, not just an end
+card).
+
+Beats from the 24-point survey (frame = first seen; survey step 56f):
+- f0-112 Before/After talking-head compare
+- f168 neon-sign insert "nothing like what I see on Instagram" (cyan/pink
+  neon tubes on the purple wall)
+- f224-336 first question-mark segment: big outlined "?" with "lack of
+  direction" label; "you need to know exactly" caption; "SCENE" neon pill
+  sticker with sparkle graphics
+- f560 red-flash frame (single-frame red wash over the After phone)
+- f616 second "?" segment: "bad design"
+- f1008 third "?" segment: "poor post production"
+- f1176 effects tag list: "vignette / blurs / aberration" as stacked
+  outlined pill labels
+- keyword captions on the speaker: white bold sans 1-2 words lower third
+  ("that look", "and", "exposure", "just"), static holds, hard swaps
+Structure: mistake segments are marked by the recurring outlined "?"
+motif + label; each is one continuous shot, no letter builds observed.
