@@ -170,3 +170,20 @@ Additional measurements (2026-12-01, second pass):
 - **Persistent brand element (04, 19, 21, 22).** Every reel parks one
   constant element across all beats - footer CTA (21), mascot + title
   (04), end card held ~7s (19). Captions change; the brand layer doesn't.
+
+Softness recipe (measured 2026-12-01 on reel 02 after owner feedback that
+hard-rendered captions read harsh against the reference):
+
+- **Letter entries grow, not pop.** Each letter scales ~1.26 -> 1.0 with an
+  ease-out (cubic) over ~4 frames, with a ~2-frame alpha ramp and a small
+  downward settle (~14px at 1080x1920). Verified on the "MEAN" build
+  (f130-140): letters visibly grow while entering, and the whole
+  composition keeps a slow scale drift after settling.
+- **Hero red is deep, not bright.** Settled letters sample to a mean of
+  ~(143,19,23) with an internal vertical gradient: top ~(141,3,5),
+  bottom ~(146,52,60). Flat saturated red reads cheaper.
+- **Shadows are ambient, not drop.** A wide, heavily blurred dark halo
+  (blur ~10px at letter scale, low alpha ~110, offset only ~4-8px down),
+  not a hard offset shadow. Letter edges themselves stay soft (~1-2px).
+- **Satellites get the same treatment** - same build, same soft halo,
+  just smaller and cream.
