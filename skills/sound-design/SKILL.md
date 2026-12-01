@@ -88,3 +88,25 @@ saved SFX sites/resource doc, myinstants for meme SFX with licence check,
 licensed music only, and flag copyrighted songs before posting. The
 video's suggested platform (Epidemic Sound) is paid - use only if the
 owner approves it.
+
+## Measured SFX density across the owner's 9 reference reels (2026-12-01)
+
+Spectral-flux + band analysis on each reel's audio (10ms hops). These are
+detector counts, not hand labels - treat individual hits as approximate.
+
+- Every reference runs a designed SFX layer on top of voice+bed: roughly
+  1-3 sharp transient hits per second (impacts/pops), landing on caption
+  pops, hero word landings and cuts. barsol02: ~2 hits/sec sustained.
+- Whooshes sit on section transitions, not on captions. barsol02 whoosh
+  segments: 7.58, 14.32, 15.23, 17.69, 19.01, 20.93, 22.53s - every one
+  on a visual transition. nikhil23 clusters hits exactly on hero landings
+  (0.51-0.86s, 4.13-4.29s). rohit24 raises SFX density into the outro
+  (clusters 28.2-31.7s + whooshes) - the sell moment gets the most sound.
+- Loudness dynamics are wide: p90/p10 RMS ~6x on every reel measured.
+  A flat, constant-level mix is a tell that no sound design happened.
+
+Working recipe used for the 2026-12-01 test edit (synthesized, no sample
+packs): soft ~150Hz pop (fast pitch drop, 0.14s) on each hero word build;
+noise whoosh sweeping 400 -> 2600Hz over 0.35s centred on each flash
+transition, preceded by a 0.55s riser peaking at the flash; soft limiter
+at 0.95 on the final mix; voice untouched on top.

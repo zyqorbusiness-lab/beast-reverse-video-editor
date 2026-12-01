@@ -1,6 +1,6 @@
 # Reference Study: Overview
 
-> **Now 22 studies.** Studies 01-05 (below) are the original edit-reference-kit
+> **Now 24 studies.** Studies 01-05 (below) are the original edit-reference-kit
 > v1.0 set. Studies 06-22 were added from the owner's Instagram "edit
 > reference" saved collection - see "Studies 06-22" further down for their
 > rows, viewing status and summary, `WHEN-TO-USE.md` for which style fits
@@ -108,6 +108,8 @@ transitions (see `skills/reference-deconstruction`).
 | 20 | @mosycreate | 1280x720 @ 30 | 29.00s | 870 | ~38 [21 hits] (19 in a 4.27s montage) | 48 | Accelerating button montage 15 -> 4 frames under near-silence, window-to-caret morph, style flicker |
 | 21 | @tahrima_motion | 720x1280 @ 29.97 | 45.48s | 1363 | ~13-15 inside the After panel [full-frame cuts.txt empty] | 80 | Before/After portfolio wrapper, mixed-scale glow captions, 1-frame background colour flip, chapter cards |
 | 22 | @barsolmedia | 720x1280 @ 30 | 28.97s | 869 | ~17 [9 + 6 scdet + 2 by eye] | 33 | Silhouette matte flashes (2+3f, 2+1f), text on spirals/rings, B&W grade on the punch word, letterbox squeeze |
+| 23 | Nikhil | 1440x2560 @ 60 (studied at 30) | 6.8s | 204 | 6 plates [survey] | 11 transient hits | Cinematic stage ad: masked subject, gradient display heroes (white->blue), thermal 1-frame flash, SFX hits on hero landings |
+| 24 | Rohit Raj | 1080x1920 @ 30 | 32.7s | 982 | ~10 sections [survey] | 33 transient hits + 7 whoosh segments | POV portfolio wrapper: Final vs Raw panels on lime, yellow highlighter keyword captions, SFX density rises into outro |
 
 Note: 10 and 22 share the same Barsol "proof, not logo" voice-over - 22 is
 Barsol's own ad, 10 is ara.editorr's re-edit of it shown inside a portfolio
@@ -194,6 +196,8 @@ applies: these are measured examples from each reel, not defaults.
 | imzache 17/18 | glow captions | glow pulse entries | three-hooks structure (17) | cut | #FAEC0B / #F5CE0E |
 | motionmix 09 | script write-on | write-on stroke | neon clone graphics | cut | #61EA51 |
 | faisalintech 06 | lime accents on 3D UI | 3D UI motion | - | cut | #A0FF58 |
+| nikhil 23 | gradient display (white->blue), left-aligned | word-by-word, hero lands last with SFX hit | graphic pills/X/halftone, ghosted mega-text | 1f thermal flash; plate change ~1s | blue/cyan |
+| rohit-raj 24 | dark sans + yellow highlighter boxes | static wrapper; highlights pop in Final panel | chat bubbles, censor gags | cut; SFX density peaks at outro | lime + yellow |
 
 Shared grammar across families: (1) one hero style per reel, never mixed
 with a second hero; (2) entries are either letter-level builds

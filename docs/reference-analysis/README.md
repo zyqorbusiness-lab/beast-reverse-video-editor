@@ -1,6 +1,6 @@
 # Reference analysis
 
-Frame-level studies of 22 reels (01-05 from edit-reference-kit v1.0, 06-22 from the Instagram 'edit reference' saved collection) from the owner's edit-reference-kit v1.0.
+Frame-level studies of 24 reels (01-05 from edit-reference-kit v1.0, 06-22 from the Instagram 'edit reference' saved collection, 23-24 sent by the owner 2026-12-01 for the sound/smoothness pass).
 Every file here is words and numbers only - no reference frames or audio are
 committed (see ../LICENSING.md). Read 00-overview.md first.
 
@@ -33,6 +33,8 @@ lesson.
 - [20-mosycreate-higgsfield-one-button-ad](20-mosycreate-higgsfield-one-button-ad.md)
 - [21-tahrima-three-edit-mistakes-before-after-wrapper](21-tahrima-three-edit-mistakes-before-after-wrapper.md)
 - [22-barsol-proof-not-logo-agency-ad](22-barsol-proof-not-logo-agency-ad.md)
+- [23-nikhil-cheapest-standout-stage-ad](23-nikhil-cheapest-standout-stage-ad.md)
+- [24-rohit-raj-pov-vsl-wrapper](24-rohit-raj-pov-vsl-wrapper.md)
 
 Which style for which video: see WHEN-TO-USE.md.
 
@@ -84,4 +86,8 @@ Which style for which video: see WHEN-TO-USE.md.
 | 21 | [tahrima-three-edit-mistakes-before-after-wrapper](21-tahrima-three-edit-mistakes-before-after-wrapper.md) | https://www.instagram.com/tahrima_motion/reel/DaFaIEGIFvx/
 - |
 | 22 | [barsol-proof-not-logo-agency-ad](22-barsol-proof-not-logo-agency-ad.md) | https://www.instagram.com/barsolmedia/reel/DcbdZShTGoZ/
+- |
+| 23 | [nikhil-cheapest-standout-stage-ad](23-nikhil-cheapest-standout-stage-ad.md) | https://www.instagram.com/reel/DgDV0j8s17X/
+- |
+| 24 | [rohit-raj-pov-vsl-wrapper](24-rohit-raj-pov-vsl-wrapper.md) | https://www.instagram.com/reel/DgS33TgBARm/
 - |

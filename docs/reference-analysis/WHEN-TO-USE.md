@@ -1,4 +1,4 @@
-# Kab kaunsa edit style use karein (studies 01-22)
+# Kab kaunsa edit style use karein (studies 01-24)
 
 Words only. Numbers are from the per-reel studies; open the study for frame counts.
 
@@ -13,6 +13,8 @@ Words only. Numbers are from the per-reel studies; open the study for frame coun
 | AI tool ad with a reveal | "Levels" structure or accelerating montage, then pivot | 14, 20 | Montage 15 -> 4 fr per item; audio duck under montage |
 | Portfolio / showreel (apna kaam dikhana) | Wrapper: SOURCE vs SIGNATURE, Before/After panel, name + DM line | 03, 04, 10, 21 | Wrapper stays static; edit plays inside |
 | Podcast / long talk clips | Kinetic captions, minimal B-roll | 01, 02 | Word-by-word captions |
+| Ultra-short statement ad (<10s) | Cinematic stage set, masked subject, gradient display heroes, plate per ~1s, SFX hit on each hero | 23 | 1f thermal flash; white->blue gradient type |
+| VSL / long-form portfolio proof | Final vs Raw stacked panels on a bright wrapper, highlighter keyword captions inside | 24 | Wrapper static; SFX density peaks at outro |
 
 Rules of thumb
 - Fast cuts (<0.5s) only on rhythm peaks; hold 1.5-4s when a point needs to land.
