@@ -237,9 +237,8 @@ the bg fade. Pipeline: `motion-graphics` logo-reveal component.
 - `audio-sync` - silence under the montage, cuts on onsets.
 - `asset-sourcing` - style variants of one composition, brand button
   references.
-- `motion-doctrine` - 3-frame settles, 1-2 frame flicker.
-- `deterministic-render` / `vidbucks` - HTML-rendered cards at exact frame
-  counts.
+- `deterministic-render` - HTML-rendered cards at exact frame counts,
+  3-frame settles, 1-2 frame flicker.
 - `colour-theory` - one accent per scene on neutral grey.
 - `reference-deconstruction` - scene detector misses 1-2 frame style
   swaps; hand-count shots.

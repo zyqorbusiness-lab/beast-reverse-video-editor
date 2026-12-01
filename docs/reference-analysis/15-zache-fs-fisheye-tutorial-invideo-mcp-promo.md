@@ -229,18 +229,17 @@ colour #FCF226-ish, glow 8-12px (estimate).
 
 ## Which skills in this repo apply
 
-- `video-clone` / `paper-cutout` - mixed-media comic collage around a
-  white-outlined cut-out presenter.
+- `motion-graphics` - mixed-media comic collage around a white-outlined
+  cut-out presenter.
 - `kinetic-typography` - path/arc text, ransom-note glyph randomiser,
   stacked word builds.
 - `captions` - single-word glow captions with keyword colouring.
 - `motion-graphics` - chapter tiles, write-on arrow, bubble frame + rim
   highlight, screen-recording virtual camera with tilt and DOF.
-- `motion-doctrine` - 3-4 frame settles, 1-2 frame flashes.
 - `edit-planning` - two-act structure (lesson -> tool promo) with a
   per-beat look.
 - `audio-sync` - snapping flashes and punch-ins to onsets.
-- `deterministic-render` / `vidbucks-footage-edit` - lens warp + circular
+- `deterministic-render` - lens warp + circular
   matte on B-roll, generated 1-2 frame invert transitions.
 - `colour-theory` - single yellow accent against a blue room and dark UI.
 - `reference-deconstruction` / `video-reverse-engineering` - several

@@ -219,7 +219,6 @@ technique to copy for retention.
 - `colour-theory` - purple base with a one-frame red mood flip.
 - `edit-planning` - punch-in sides, chapter structure.
 - `audio-sync` - card and list timing on onsets/word stamps.
-- `vidbucks-footage-edit` - talking-head cleanup and jump cuts.
 - `reference-deconstruction` - detector misses cuts inside a static
   wrapper; crop before scene detection.
 - `qa-and-delivery` - showreel/before-after wrapper as a deliverable.

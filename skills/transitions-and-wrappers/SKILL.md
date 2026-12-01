@@ -239,7 +239,7 @@ video). This skill is the how.
 - **Flame wipe** (15): 3 full-cover frames + ~4 fr burn-off; yellow
   #FAC919 / #FAE718 in that reel.
 - **Torn paper** (10, 13, 22): torn-edge alpha opens ~6 fr over a
-  colour page / B-roll strip. Pairs with `paper-cutout`.
+  colour page / B-roll strip. Build the torn-edge plates with `motion-graphics`.
 - **Page-edge wipe** (14): push into pages, page edge sweeps diagonally,
   next shot shows through the gap, ~6 fr. Animated polygon mask.
 - **Particle dissolve** (12): wall behind the host disintegrates over ~6

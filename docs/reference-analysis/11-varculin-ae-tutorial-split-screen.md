@@ -209,4 +209,3 @@ collage and only shown fully at 80.3s.
 - `captions` (karaoke-dim word captions)
 - `colour-theory` (monochrome TH vs purple/magenta/green graphics)
 - `edit-planning` (step structure), `deterministic-render`, `qa-and-delivery`
-- `vidbucks-footage-edit` may also fit for the screen-recording assembly (not checked in depth)

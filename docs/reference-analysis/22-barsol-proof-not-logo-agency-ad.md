@@ -132,7 +132,7 @@ Where: 5.63-7.13, red page, rip opens over a $100 bill, "REBRAND" red
 extruded.
 How (AE): torn-paper PNG pairs on a solid, animate apart; extruded text
 via repeated offset copies or Cinema 4D renderer. Pipeline:
-`paper-cutout` torn-edge reveal; `kinetic-typography` faux extrusion.
+torn-edge reveal with `motion-graphics` plates; `kinetic-typography` faux extrusion.
 
 ### 7. Face-fragment collage tiles
 Where: 7.13-9.53, crops of her own eye/mouth/hairline as tiles around her.
@@ -236,13 +236,12 @@ draw-on + Glow; end card dots with bounce expressions. Pipeline:
   extrusion, mixed fonts.
 - `captions` - per-word style tokens and hero-word logic.
 - `motion-graphics` - tracking box, card frame, face tiles, neon logo
-  reveal, bouncing-dot end card.
-- `paper-cutout` - torn-paper reveal, flying document.
+  reveal, bouncing-dot end card, torn-paper reveal, flying document.
 - `colour-theory` - red palette matched to the set, one B&W phrase.
 - `asset-sourcing` - generated museum plate.
 - `edit-planning` - one treatment per line, beat sheet.
 - `audio-sync` - flashes and cuts on onsets.
-- `deterministic-render` / `vidbucks-footage-edit` - roto-driven flashes
+- `deterministic-render` - roto-driven flashes
   and scene-locked text on talking-head footage.
 - `reference-deconstruction` - detectors missed the 17.93 cut and the end
   card dissolve; check at native fps.

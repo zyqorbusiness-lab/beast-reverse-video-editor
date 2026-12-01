@@ -90,7 +90,7 @@ with fading opacity, toggle = knob position + colour swap over ~6 frames.
 CapCut: PNG layers + "Bounce" keyframe curves.
 How (repo pipeline): `motion-graphics` UI component library: `Ripple`,
 `SpringPop(origin)`, `Toggle(state)`, `CursorPath`. Rebuild real app UI in
-HTML/SVG at 1:1 for crisp scaling (Remotion/HyperFrames in `vidbucks`).
+HTML/SVG at 1:1 for crisp scaling, rendered via `deterministic-render`.
 
 ### 3. UI objects used as words inside a sentence
 Where: 3.75 (post thumbnail inside "You lose [thumb]"), 12.25-13.67
@@ -225,8 +225,7 @@ with animated radius.
 - `captions` - word timestamps; bracket-style caption boxes.
 - `edit-planning` - beat sheet with light/dark world per beat.
 - `audio-sync` - UI clicks on onsets; music drop for the joke beat.
-- `deterministic-render` / `vidbucks` - HTML/Remotion UI scene with a
-  camera track and sub-frame motion blur.
-- `video-clone` - 2D motion-graphics style cloning of this UI look.
+- `deterministic-render` - HTML/Remotion UI scene with a camera track
+  and sub-frame motion blur.
 - `colour-theory` - Instagram gradient as the only accent on neutral grey.
 - `qa-and-delivery` - legibility of small UI text at phone size.

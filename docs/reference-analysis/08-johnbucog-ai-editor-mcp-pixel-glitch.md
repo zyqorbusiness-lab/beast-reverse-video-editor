@@ -216,6 +216,5 @@ I'll send you how to connect it."
 - `edit-planning` - one-location multi-angle shot list.
 - `audio-sync` - glitch hits on onsets.
 - `deterministic-render` - seeded mosaic/grid transitions, echo blend.
-- `video-clone` - for cloning the glitch/pixel-art look.
 - `reference-deconstruction`, `video-reverse-engineering` - re-run with a
   lower scene threshold on dark footage.
