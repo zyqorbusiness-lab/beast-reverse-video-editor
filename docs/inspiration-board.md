@@ -1,7 +1,9 @@
 > Historical note (2026-12-01): this file is a historical record only. It
 > is not a look-reference source and has no fallback role. Edit look/style
-> comes only from the owner's fixed Instagram reference; if none is fixed
-> for an edit, ask the owner first - never fall back to this board.
+> comes only from the Instagram reference chosen for that video:
+> every video follows its own Instagram reference. If a video's
+> reference is unclear or none is chosen, ask the owner first - never
+> fall back to this board.
 
 # Pinterest inspiration board (research pass 2026-11-19)
 

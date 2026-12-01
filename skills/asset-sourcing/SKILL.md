@@ -1,17 +1,19 @@
 ---
 name: asset-sourcing
-description: Source music, SFX, fonts and images legally and free, licensed-only for anything that ships. Edit look/style references come only from the owner's fixed Instagram reference, never from Pinterest. Use whenever an edit needs an external asset.
+description: Source music, SFX, fonts and images legally and free, licensed-only for anything that ships. Edit look/style comes only from each video's own Instagram reference, never from Pinterest. Use whenever an edit needs an external asset.
 ---
 
 # Asset sourcing
 
 ## Two categories, two rulesets
 
-**Inspiration/reference** (the owner's fixed Instagram reference reel):
-study freely, never ship. The edit's look/style (captions, colours,
-transitions, SFX feel) is taken ONLY from the owner's fixed Instagram
-reference for that edit. No Pinterest boards or other sites as a look
-fallback; if no Instagram reference is fixed, ask the owner first.
+**Inspiration/reference** (the Instagram reference reel chosen for the
+video): study freely, never ship. The edit's look/style (captions,
+colours, transitions, SFX feel) is taken ONLY from that video's own
+Instagram reference - every video follows its own Instagram reference,
+never one reel's style applied to every video. No Pinterest boards or
+other sites as a look fallback; if a video's reference is unclear or
+none is chosen, ask the owner first.
 Reference frames never enter the deliverable or the repo.
 
 **Shippable assets** (music, SFX, fonts, stock): only sources with a
@@ -57,9 +59,10 @@ of the licence rules above - the ledger and red flags still apply to
 anything that ships.
 
 **References**
-- Look/style reference = the owner's fixed Instagram reference only
+- Look/style reference = each video's own Instagram reference only
   (`skills/edit-planning`). Do not collect Pinterest references for look
-  and do not use Pinterest as a fallback. Ask the owner if none is fixed.
+  and do not use Pinterest as a fallback. Ask the owner if a video's
+  reference is unclear or none is chosen.
 
 **Assets** (images, textures, overlays, stickers, backgrounds - not look
 references)

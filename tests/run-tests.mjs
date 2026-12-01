@@ -177,10 +177,10 @@ for (const f of ['skills/asset-sourcing/SKILL.md', 'skills/edit-planning/SKILL.m
   check(`${f}: Pinterest never a look-reference source`, bad.length === 0);
   check(`${f}: no "5-10 Pinterest" references mandate`, !/5-10\s+Pinterest/i.test(rd(f)));
 }
-check('asset-sourcing: look comes only from fixed Instagram reference',
-  /only from the owner's fixed Instagram\s+reference/i.test(rd('skills/asset-sourcing/SKILL.md')));
-check('edit-planning: asks owner when no Instagram reference fixed',
-  /fixed Instagram reference/.test(rd('skills/edit-planning/SKILL.md')) && /ask the owner first/.test(rd('skills/edit-planning/SKILL.md')));
+check('asset-sourcing: look comes only from each video\'s own Instagram reference',
+  /ONLY from that video's own\s+Instagram\s+reference/i.test(rd('skills/asset-sourcing/SKILL.md')));
+check('edit-planning: asks owner when a video\'s reference is unclear or unchosen',
+  /own Instagram reference/.test(rd('skills/edit-planning/SKILL.md')) && /ask the owner first/.test(rd('skills/edit-planning/SKILL.md')));
 const cap = rd('skills/captions/SKILL.md');
 check('captions: no fixed "Ground truth" style (barsol)', !/Ground truth/i.test(cap));
 check('captions: bans default purple / invented style', /never\s+default to purple/i.test(cap) && /never\s+invent a caption style/i.test(cap));
@@ -207,6 +207,22 @@ check('captions: emphasis count measured from reference (no fixed 1-3 per senten
 check('captions: transition placement measured from reference (no fixed cuts-only rule)', !/Transitions happen on cuts/i.test(cap) && /transitions sit on cuts or on captions is measured from the\s+chosen reference/i.test(cap));
 check('captions: glow usage measured from reference (no fixed glow restriction)', /Glow usage[\s\S]{0,100}?measured from the chosen\s+reference/i.test(cap) && !/selective glow only/i.test(cap));
 check('README: no fixed white/neutral caption base default', !/white\/neutral base/i.test(rd('README.md')));
+
+// 4d. Per-video Instagram reference rule (owner, 2026-12-01): every video
+// follows its own Instagram reference - never one reel applied to every
+// video - and the owner is asked when a video's reference is unclear.
+for (const f of ['README.md', 'docs/WORKFLOW.md', 'docs/inspiration-board.md', 'skills/asset-sourcing/SKILL.md', 'skills/edit-planning/SKILL.md', 'skills/captions/SKILL.md']) {
+  check(`${f}: per-video rule (every video follows its own Instagram reference)`,
+    /every video follows its own Instagram reference/i.test(rd(f)));
+  check(`${f}: no "fixed Instagram reference" one-reel-for-all wording`,
+    !/fixed Instagram reference/i.test(rd(f)));
+}
+for (const f of ['README.md', 'docs/WORKFLOW.md', 'docs/inspiration-board.md', 'skills/asset-sourcing/SKILL.md', 'skills/edit-planning/SKILL.md']) {
+  check(`${f}: asks the owner when a video's reference is unclear or none chosen`,
+    /unclear/i.test(rd(f)) && /ask the owner/i.test(rd(f)));
+}
+check('captions: measurement source is the reference chosen for this video',
+  /Instagram reference chosen for this video/i.test(cap));
 
 // 5. No reference footage committed anywhere in the tree
 // mixed_audio.wav is a regenerable synthesized artifact (gitignored), not

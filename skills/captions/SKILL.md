@@ -5,14 +5,15 @@ description: Word-by-word animated captions for talking-head and voiceover clips
 
 # Captions
 
-Measurement source: the Instagram reference chosen for this edit. The
-studies in `docs/reference-analysis/` (e.g. `02-barsol-podcast-captions.md`)
+Measurement source: the Instagram reference chosen for this video -
+every video follows its own Instagram reference. The studies in
+`docs/reference-analysis/` (e.g. `02-barsol-podcast-captions.md`)
 are measured examples of how to measure, not a fixed style to copy.
 
 ## Strict rule (owner, 2026-12-01)
 
-Caption style comes ONLY from the Instagram reference reel picked for the
-edit: colours, fonts, sizes, placement and animation are measured from it
+Caption style comes ONLY from the Instagram reference reel picked for
+this video: colours, fonts, sizes, placement and animation are measured from it
 (`docs/reference-analysis/`). Never invent a caption style and never
 default to purple (or any) captions - the accent and base colours are
 whatever the chosen reference measures to. If no reference is fixed for the edit, ask the owner before

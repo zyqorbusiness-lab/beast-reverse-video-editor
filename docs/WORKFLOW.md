@@ -19,7 +19,7 @@ audio density, storyboard one line per beat. Skill: edit-planning.
 
 ## 3. Source
 
-Look reference: only the owner's fixed Instagram reference (ask if none is fixed; no Pinterest fallback). Licensed music/SFX/fonts with a
+Look reference: each video's own Instagram reference, chosen per video - every video follows its own Instagram reference, never one reel for every video (ask the owner if a video's reference is unclear or none is chosen; no Pinterest fallback). Licensed music/SFX/fonts with a
 ledger row each. Skill: asset-sourcing.
 
 ## 4. Build

@@ -63,9 +63,11 @@ reference media in this repo.
 - **End cards vary with the job:** ~0.75s when the video ends on the line
   (16), ~1.2s CTA (07), ~2.9-3.2s logo holds (12, 13), ~4.9s (22), ~7.25s
   when it doubles as a loop gap (19).
-- **Look comes from the fixed Instagram reference, before the
+- **Look comes from the video's own Instagram reference, before the
   storyboard:** edit look/style (captions, colours, transitions, SFX
-  feel) follows only the owner's fixed Instagram reference for this edit.
-  If none is fixed, ask the owner first - no Pinterest or other fallback
+  feel) follows only the Instagram reference chosen for this video.
+  Every video follows its own Instagram reference - never one reel's
+  style applied to every video. If a video's reference is unclear or
+  none is chosen, ask the owner first - no Pinterest or other fallback
   for look. Pick the music before locking the cut budget so cuts can
   follow its onsets (see `skills/asset-sourcing/SKILL.md`).

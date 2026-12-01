@@ -79,13 +79,14 @@ The owner's standing rule for every edit built with this toolkit:
 - **Fully human-made look.** Every edit must look like a skilled human
   editor made it - nobody should be able to tell it's AI. No template
   feel, no one preset repeated across the reel.
-- **Style comes from the owner's Instagram reference, strictly.** Edit
-  style, captions, colours, transitions and SFX choices follow the
-  reference reel(s) picked for the edit - the frame-level studies in
-  `docs/reference-analysis/` and the reel links table in
-  `docs/reference-analysis/README.md` - never an invented or default
-  style. If no reference is fixed for the edit, ask the owner which one
-  before styling anything.
+- **Style comes from each video's own Instagram reference, strictly.**
+  Every video follows its own Instagram reference - the reel chosen for
+  that video, never one reel's style applied to every video. Edit style,
+  captions, colours, transitions and SFX choices follow that chosen
+  reference - the frame-level studies in `docs/reference-analysis/` and
+  the reel links table in `docs/reference-analysis/README.md` - never an
+  invented or default style. If a video's reference is unclear or none
+  is chosen, ask the owner before styling anything.
 - **No default caption colours.** Captions are never purple (or any
   invented colour) by default: the caption accent and base colours are
   whatever the chosen reference measures to. See
@@ -114,8 +115,9 @@ The owner's standing rule for every edit built with this toolkit:
 
 ## Sourcing (owner's workflow)
 
-Look/style reference: only the owner's fixed Instagram reference (ask if
-none is fixed; no Pinterest fallback). Assets from licensed sources, SFX
+Look/style reference: each video's own Instagram reference, chosen per
+video - never one reel for every video (ask the owner if a video's
+reference is unclear or none is chosen; no Pinterest fallback). Assets from licensed sources, SFX
 from SFX sites / the owner's saved lists and resource doc, music picked to fit the mood and cut rhythm,
 always the highest-quality file, and a sources list per project. Full
 rules: "Owner's sourcing workflow" in `skills/asset-sourcing/SKILL.md`.
