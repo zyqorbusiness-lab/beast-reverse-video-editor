@@ -60,6 +60,12 @@ video). This skill is the how.
 | Invert flash | 1 fr; bright + negative pair, both radial-blurred, 2 fr | 30 | 15 |
 | Light-grey flash | 2 fr | 30 | 15 |
 | White flash / halftone frame / glitch frame | 1 fr | 24 | 18 |
+| White-flash chain (bloom -> vertical smear -> speaker silhouette ->
+  dotted-pattern resolve) | ~9-10 fr total: 1 fr bloom, 2-3 fr full white
+  with vertical directional smear, 2-3 fr silhouette hold, 2-3 fr pattern
+  resolve; next section's first caption starts on the settle frame | 30 | 02 |
+| Step card build (script word + outlined numeral + glow sans) | 3-element
+  composition parks lower-left, static once in | 30 | 11 |
 | Glitch + ink, milky dip | 2 fr | 24 | 18 |
 | White/ink cluster | 4 fr | 24 | 18 |
 | Card pop | 1 white frame on entry | 30 | 13 |

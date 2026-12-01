@@ -100,3 +100,53 @@ reference media in this repo.
 - **Glow is a system choice.** Glow captions appear where the whole reel
   uses glow (09, 15, 17, 21) - consistent with the selective-glow rule
   above.
+
+## Measured animation vocabulary (frame-stepped 2026-12-01)
+
+Entry styles actually used by the references, with frame numbers at 30fps
+unless noted. Pick the entry the chosen reference uses for that word role;
+do not apply one pop to every word.
+
+- **Letter-by-letter hero build (02).** Condensed hero words accumulate
+  ~1 letter per 1-2 frames, left to right (NOBODY: 7 frames to full width,
+  then hold). Reads as a weighted typewriter, not a fade.
+- **Type-on, 1 letter per frame (16, also 10).** Yellow serif-italic
+  keyword "forever": f-f o-for-fore-forev-forever over 5 frames, glow
+  arrives with the last letter.
+- **Arc entry with motion blur (02).** A word can sweep in along a curved
+  path with 3-4 ghost copies trailing along the arc (directional blur from
+  actual velocity), settling in ~5 frames. The ghost trail is the
+  signature; a clean pop does not read the same.
+- **Script write-on (09).** Neon script words ("One step") draw themselves
+  stroke by stroke over ~6-10 frames while plain caps words around them
+  pop whole.
+- **Slide-up giant word (07).** Background-scale payload words (35-46% of
+  frame height, `#A40005`) rise into place over ~4 frames with a slight
+  overshoot; the previous giant word slides out in the same beat.
+- **Satellite script words (02).** Small connective words in a light
+  handwritten/italic script (`#FCECE2`, ~3-4% frame height) sit around the
+  hero word - intro phrase above-left, tail phrase below-right, overlapping
+  the hero's bounds - and appear 2-4 frames AFTER the hero lands. Hero
+  first, grammar second.
+- **Per-role styling within one composition (02, 09, 17).** A single beat
+  mixes: ultra-condensed caps hero (60-86% frame width, scales to own its
+  line), small bold caps connectives, script/neon accent words. One font
+  size per block is the generic tell.
+- **Asymmetric anchor (02, 17).** The composition's anchor moves between
+  beats (center-left ~45-65% frame height for payload lines, higher for
+  emphasis). A fixed centered grid is the generic tell.
+- **Edge microtext (07).** Vertical white microtext (~1.5% frame height,
+  rotated 90 deg) can run down both frame margins as decorative texture.
+- **Step cards (11).** Tutorial step cards are 3-element compositions:
+  script-font "Step" with coloured glow + white outlined numeral + glow
+  sans keyword ("Tracking"), parked lower-left, static once in.
+- **Hand-drawn accents (02, 16, 17).** Red scribble circles/arcs around
+  speaker or word, "!!!" clusters, highlight boxes behind keywords
+  (yellow `#FAFA0C` in 16, `#FAEC0B` with glow in 17). Drawn rough, not
+  geometric.
+
+Measured accent colours: barsol crimson `#B32433`/`#AF2231` (02);
+johnbucog red `#A40005`/`#B10003` (07, 08); zache yellow `#FAFA0C` (16);
+imzache yellow `#FAEC0B`, deep gold `#F5CE0E` (17); motionmix green
+`#61EA51` (09); faisalintech lime `#A0FF58` (06); varculin green `#7AE926`
+(11). Satellite cream `#FCECE2` (02).
