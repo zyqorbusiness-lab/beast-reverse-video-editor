@@ -14,9 +14,8 @@ are measured examples of how to measure, not a fixed style to copy.
 Caption style comes ONLY from the Instagram reference reel picked for the
 edit: colours, fonts, sizes, placement and animation are measured from it
 (`docs/reference-analysis/`). Never invent a caption style and never
-default to purple (or any) captions - the accent is the reference's
-measured accent, on a white/neutral base unless the reference shows
-otherwise. If no reference is fixed for the edit, ask the owner before
+default to purple (or any) captions - the accent and base colours are
+whatever the chosen reference measures to. If no reference is fixed for the edit, ask the owner before
 styling captions.
 
 ## Timing source
@@ -27,7 +26,9 @@ ear pass is for choosing emphasis, not timing.
 
 ## The pop
 
-- One word visible at a time (or the current phrase chunk of 2-4 words).
+- How many words are visible at once (single words or phrase chunks) is
+  measured from the chosen reference - frame-step its captions. No fixed
+  chunk-size default.
 - Entrance, size and settle timing: measure from the chosen reference
   (frame-step its pops). Starting point only if the reference shows a pop:
   scale ~1.0 -> ~1.15 over ~4 frames @30fps.
@@ -36,7 +37,8 @@ ear pass is for choosing emphasis, not timing.
 
 ## Emphasis words
 
-- Pick 1-3 per sentence maximum: the words that carry the point.
+- How many emphasis words per sentence is measured from the chosen
+  reference; pick the words that carry the point. No fixed count default.
 - Style: whatever the reference does for emphasis (accent colour, weight
   jump, italic or serif only if the reference shows it), held for exactly
   the spoken duration of the word, then back to base style.
@@ -53,9 +55,10 @@ ear pass is for choosing emphasis, not timing.
 
 ## Discipline
 
-- Transitions happen on cuts, not on captions.
-- No glow on captions unless the accent system already uses glow
-  elsewhere; selective glow only.
+- Whether transitions sit on cuts or on captions is measured from the
+  chosen reference - apply them the way the reference does.
+- Glow usage (on captions or elsewhere) is measured from the chosen
+  reference - apply glow only the way the reference does.
 
 ## Evidence from studies 06-22 (examples only)
 

@@ -15,7 +15,7 @@ PARTIAL (implemented at toolkit level, not exhaustively), DOCUMENTED
 | Step 4 gapless timeline | skills/edit-planning + docs/templates/timeline.md | DONE (template + rule) |
 | Step 5 style breakdown (pacing, animation language, sync rules) | docs/reference-analysis/* per-reel sections | DONE for the 5 studied reels |
 | Step 6 mistakes/drift audit + improvements | skills/qa-and-delivery + tools/side_by_side.sh (numeric mean-abs-diff drift) | DONE (drift dogfooded as determinism proof) |
-| Step 6B Pinterest inspiration board | docs/inspiration-board.md | DONE (live pass 2026-11-19, 10 references with borrow notes; URLs + notes only, no images) |
+| Step 6B Pinterest inspiration board | docs/inspiration-board.md | DONE (live pass 2026-11-19, 10 pin URLs; URLs + notes only, no images; historical record only since 2026-12-01 - not a look source or fallback) |
 | Step 7 asset sourcing priority (Pinterest/Google real assets, Iconify/Lucide, Pexels/Pixabay/Mixkit/Wikimedia, own recordings, licensed audio) | skills/asset-sourcing | DOCUMENTED (approved-source list + ledger rule + red flags) |
 | Step 8 hybrid build (Engine A Playwright / Engine B Remotion) | skills/deterministic-render; examples/kinetic-demo (Engine A) | Engine A DONE + verified; Engine B DOCUMENTED only |
 | window.seekToFrame harness | examples/kinetic-demo/render.mjs + composition.html (window.__frame clock, equivalent contract) | DONE |

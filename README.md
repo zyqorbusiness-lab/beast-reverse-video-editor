@@ -87,9 +87,9 @@ The owner's standing rule for every edit built with this toolkit:
   style. If no reference is fixed for the edit, ask the owner which one
   before styling anything.
 - **No default caption colours.** Captions are never purple (or any
-  invented colour) by default: the caption accent is the reference's
-  measured accent, on a white/neutral base unless the reference shows
-  otherwise. See `skills/captions/SKILL.md`.
+  invented colour) by default: the caption accent and base colours are
+  whatever the chosen reference measures to. See
+  `skills/captions/SKILL.md`.
 - **Native 4K, never upscaled.** Render natively at 3840x2160 (16:9) or
   2160x3840 (9:16). Plates, mattes, overlays and type are built at that
   resolution; a 1080p asset scaled up to 4K is a fail.

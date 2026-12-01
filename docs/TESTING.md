@@ -44,8 +44,9 @@ Nothing below is claimed beyond the check listed.
   file in `assets/` lacks a row in `assets/ledger.md`; `ref_audio.wav`
   and `mixed_audio.wav` exempt. Three suite tests cover fail/pass/exempt.
 - **Pinterest inspiration pass**: live signed-in session 2026-11-19, three
-  searches + one pin detail view; 10 references with borrow notes recorded
-  in `docs/inspiration-board.md` (URLs + notes only, no images).
+  searches + one pin detail view; 10 pin URLs recorded in
+  `docs/inspiration-board.md` (URLs + notes only, no images). That file is
+  now a historical record only, not a look source or fallback.
 
 - **motion_measure.py**: dogfooded on the yunsan reference (subscribe-bar
   exit). It measured a 4-frame, 118.7px move at absolute frames 369-372

@@ -195,6 +195,19 @@ const sd = rd('skills/sound-design/SKILL.md');
 check('sound-design: no unsupported "Same for SFX" ducking claim', !/Same for SFX/i.test(sd));
 check('sound-design: SFX ducking labelled as not from source video', /Not from the source video/.test(sd));
 
+// 4c. Inspiration board is historical only; caption visual defaults are measured from the reference
+const board = rd('docs/inspiration-board.md');
+check('inspiration-board: labelled historical record only', /historical record only/i.test(board));
+check('inspiration-board: no "Borrow:" directions', !/Borrow:/.test(board));
+check('inspiration-board: no style-guide / fallback role', !/is the style guide|style guide for builds|lift for concept/i.test(board));
+check('inspiration-board: no "How this board is used" usage section', !/How this board is used/i.test(board));
+check('captions: no fixed white/neutral base default', !/white\/neutral base/i.test(cap));
+check('captions: chunk size measured from reference (no fixed 2-4 word chunk default)', !/2-4 words/i.test(cap) && /visible at once[\s\S]{0,160}?measured from the chosen reference/i.test(cap));
+check('captions: emphasis count measured from reference (no fixed 1-3 per sentence default)', !/1-3 per sentence/i.test(cap) && /emphasis words per sentence is measured from the chosen\s+reference/i.test(cap));
+check('captions: transition placement measured from reference (no fixed cuts-only rule)', !/Transitions happen on cuts/i.test(cap) && /transitions sit on cuts or on captions is measured from the\s+chosen reference/i.test(cap));
+check('captions: glow usage measured from reference (no fixed glow restriction)', /Glow usage[\s\S]{0,100}?measured from the chosen\s+reference/i.test(cap) && !/selective glow only/i.test(cap));
+check('README: no fixed white/neutral caption base default', !/white\/neutral base/i.test(rd('README.md')));
+
 // 5. No reference footage committed anywhere in the tree
 // mixed_audio.wav is a regenerable synthesized artifact (gitignored), not
 // committed content - exclude it from the no-binaries check.
