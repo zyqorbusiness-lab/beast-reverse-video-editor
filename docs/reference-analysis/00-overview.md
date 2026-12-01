@@ -173,3 +173,32 @@ Reference footage and audio were analysed only. No reference frame, frame
 crop, or audio is committed to this repository. Analysis files contain words
 and numbers only; attribution is creator handle + reel URL, as above.
 See `docs/LICENSING.md`.
+
+## Cross-reel caption vocabulary (measured 2026-12-01, all at 30fps extraction)
+
+Consolidated from the per-study frame measurements. Per-video rule still
+applies: these are measured examples from each reel, not defaults.
+
+| Reel family | Hero type | Entry animation | Satellites | Exit / swap | Accent |
+|---|---|---|---|---|---|
+| barsol 02 (podcast) | red ultra-condensed (Anton-class), 63-86% frame width | letter-by-letter build, ~1-2f/letter | cream script above-left / below-right, ALSO letter-by-letter ~1f/letter | hard swap; white-flash chain (9-10f) only at scene breaks | #AF2231 / #B32433 |
+| barsol 13 (recap) | same + white serif italic words mixed in | same build; 4 type styles in one composition | tiny cream scripts at 3-4 positions | flash chain: 1f black, 2-4f white rounded-rect bloom, 2-4f white-silhouette hold, cut | red + cream |
+| barsol 22 (proof) | same; giant numeral displays on solid red cards | scattered multi-position words per beat | white/red scripts hunt gaps around subject | same family chain | red + cream |
+| metros 01 | red display, full width, behind subject | static per shot; motion from cut rate | white script arcs, serif italics per shot | 1-frame 3-shot alternation in fast stretches (f61-72) | red on white/red |
+| varculin 11 | white bold sans lowercase, lower-center (~78% h) | static holds, hard swaps | step cards: script + outlined numeral + glow sans | diagonal glass-block wipe, mint-green glow edges, 6-7f (f360-366) | #7AE926 |
+| edworld 03 | bold white sans keyword cards, one word per shot | static hold 12+f; completes by hard word swap | hand-drawn underlines on script lines | Raw/Edit wrapper constant | yellow wrapper |
+| mosycreate 19 | black ultra-bold on white ("COLLECTION") | fades / hard cuts inside UI mockups | pill stickers, microcopy | long static end card (~7s "MADE BY A HUMAN") | black/white + pink |
+| tahrima 21 | white bold sans 1-2 words, lower third | static holds, hard swaps | neon pill stickers, outlined "?" motif | red single-frame wash flash (f560) | purple wrapper |
+| johnbucog 07/08 | giant words slide up | slide-up entries | pixel-glitch moments (08) | cut on beat | #A40005 / #B10003 |
+| zache.fs 15/16 | type-on 1 letter/frame | type-on | map/canvas graphics (16) | cut | #FAFA0C |
+| imzache 17/18 | glow captions | glow pulse entries | three-hooks structure (17) | cut | #FAEC0B / #F5CE0E |
+| motionmix 09 | script write-on | write-on stroke | neon clone graphics | cut | #61EA51 |
+| faisalintech 06 | lime accents on 3D UI | 3D UI motion | - | cut | #A0FF58 |
+
+Shared grammar across families: (1) one hero style per reel, never mixed
+with a second hero; (2) entries are either letter-level builds
+(1-2f/letter) or fully static holds - nothing in between; (3) flash
+chains belong to scene breaks only, in-chunk swaps are hard cuts;
+(4) satellites are smaller type that orbits the hero at 2-4 positions;
+(5) every reel keeps ONE persistent wrapper/brand element (footer, card,
+mascot) across all beats.

@@ -246,3 +246,21 @@ draw-on + Glow; end card dots with bounce expressions. Pipeline:
 - `reference-deconstruction` - detectors missed the 17.93 cut and the end
   card dissolve; check at native fps.
 - `qa-and-delivery` - flash frame counts, text legibility.
+
+## Frame-stepped measurements (2026-12-01, 30fps extraction, 24-point survey sv_b22.jpg)
+
+Caption vocabulary (cafe set, red wallpaper): scattered multi-word
+compositions mixing red script, white script, red ultra-condensed heroes
+and white serif italic, placed at several screen positions per beat
+("gonna hold our ads" f36, "Nobody / about your logo / care / They"
+f72-108, "they're real" f360, "filmed properly" f612-648). Not a centered
+stack - each word hunts its own gap around the subject.
+
+Display moments: giant red numerals "1,000 / 10,000" on a solid red card
+(f216); "Most BRANDS" white sans + red hero over museum B-roll (f756);
+big red outlined "?" fill (f684); laptop B-roll with red blocky
+highlight text "Your clients" (f288-324); Mona Lisa museum insert with
+white script "And need me" (f792).
+
+End card (f792-828, ~1.2s+): black card, Barsol Media logo mark, email +
+website microcopy under it. Held static to the end.

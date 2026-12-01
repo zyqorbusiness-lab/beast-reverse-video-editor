@@ -224,3 +224,22 @@ type.
   backgrounds)
 - `audio-sync` (hits on transition frames), `edit-planning` (one device per sentence),
   `asset-sourcing` (torn paper, leaks, orbs), `deterministic-render`, `qa-and-delivery`
+
+## Frame-stepped measurements (2026-12-01, 30fps extraction, sequence seq_b13_flash.jpg)
+
+Flash chain at the 9.40s section break (f281-293), cross-checked against
+study 02's chain: f283 = 1 black frame; f284-287 = white rounded
+rectangles bloom in behind the subject (2-4 frames, multiplying blocks -
+this reel's variant of the dotted-pattern resolve); f288-292 = subject
+becomes a full white silhouette while the caption dims (2-4f hold); then
+hard cut into a B&W photo-montage section where photos swap with 1-frame
+solid-white rounded-square flashes between them (f294). Same skeleton as
+reel 02 (black/bloom -> white smear -> silhouette hold -> resolve), motif
+here is rounded rectangles instead of dots.
+
+Composition vocabulary at f281 (richest single frame): FOUR type styles
+in one caption - tiny cream script satellites ("The", "is", "looks",
+"more"), a red script word on an arc ("win"), small white bold sans
+("what the"), red ultra-condensed hero ("ROOM"), and white serif italic
+caps ("AFTER"). Words sit at mixed positions around the subject, not in a
+centered stack. This is the full barsol caption grammar in one frame.
