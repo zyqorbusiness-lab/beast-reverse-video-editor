@@ -10,8 +10,10 @@ accent discipline. This is what separates premium from noisy.
 
 ## The two-accent rule
 
-1. **Brand accent** - the identity colour (barsol: red, edworld: orange,
-   yunsan: pink, adito: purple). Spent on: emphasis words, key graphics,
+1. **Brand accent** - the identity colour, measured from the reference
+   being matched (measured examples: barsol: red, edworld: orange,
+   yunsan: pink, adito: purple - examples, not a palette menu; never
+   adopt one as a default). Spent on: emphasis words, key graphics,
    end cards, logo moments.
 2. **System accent** (optional, at most one) - a second colour with one
    fixed job. edworld uses green only for the active caption word. It never

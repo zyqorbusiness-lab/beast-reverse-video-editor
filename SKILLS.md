@@ -15,6 +15,7 @@
 | motion-graphics | Overlays, wrappers, UI animation, card cascades | barsol, yunsan, adito |
 | transitions-and-wrappers | Any cut beyond a hard cut (flash family, whip/blur, pixel/mosaic, letterbox, ink/flame/page, match cuts, accelerating montage) and portfolio wrappers (Source vs Signature, Before/After) | studies 06-22 (measured frame counts) |
 | audio-sync | Snapping cuts/text to the track | all five (onset data) |
+| sound-design | SFX categories, music by mood + genre, levels, waveform-peak sync, restraint | owner's reference video (DecodingYT) |
 | edit-planning | Project start: beat sheet + storyboard | edworld, yunsan, metros, adito |
 | asset-sourcing | Any external music/SFX/font/image | owner's licence rules |
 | deterministic-render | Building the actual video | adito (2.5D), metros (type) |

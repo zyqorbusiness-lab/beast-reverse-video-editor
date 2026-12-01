@@ -1,6 +1,6 @@
 # beast-reverse-video-editor
 
-A unified **video reverse-engineering + deterministic recreation** toolkit (41 skills + Python/FFmpeg tools) combining:
+A unified **video reverse-engineering + deterministic recreation** toolkit (42 skills + Python/FFmpeg tools) combining:
 - **`zyqorbusiness-lab/beast-video-editor`** (deterministic code-driven video editing, 11 craft skills, motion tracking, QA sheets, audio-onset sync)
 - **`JuneYaooo/rea-video`** (`rea_video/` forensics engine, `VIDEO.md` layered breakdown, shot classification: live/AI/3D/code, HTML/PDF reports)
 - **`kelano86/reverse-video` & `0xpratzyy/dissect`** (Zero-API-Key local teardown scripts & blueprints for Reels/Shorts/YouTube)
@@ -21,10 +21,10 @@ studied reel (creator handle + reel URL table):
 
 ## What's inside
 
-- `skills/` - eleven craft skills (deconstruction, colour, kinetic type,
-  captions, motion graphics, transitions & wrappers, audio sync, planning,
-  asset sourcing, deterministic render, QA). Each has triggers, measured numbers, and
-  rules. Index: `SKILLS.md`.
+- `skills/` - twelve craft skills (deconstruction, colour, kinetic type,
+  captions, motion graphics, transitions & wrappers, audio sync, sound
+  design, planning, asset sourcing, deterministic render, QA). Each has
+  triggers, measured numbers, and rules. Index: `SKILLS.md`.
 - `tools/` - runnable scripts: preflight checks, labeled frame extraction,
   audio onset detection, motion measurement (template tracking + easing
   fit), QA contact sheets, side-by-side [ref|render] QA with numeric drift,
@@ -81,6 +81,17 @@ The owner's standing rule for every edit built with this toolkit:
 - **Fully human-made look.** Every edit must look like a skilled human
   editor made it - nobody should be able to tell it's AI. No template
   feel, no one preset repeated across the reel.
+- **Style comes from the owner's Instagram reference, strictly.** Edit
+  style, captions, colours, transitions and SFX choices follow the
+  reference reel(s) picked for the edit - the frame-level studies in
+  `docs/reference-analysis/` and the reel links table in
+  `docs/reference-analysis/README.md` - never an invented or default
+  style. If no reference is fixed for the edit, ask the owner which one
+  before styling anything.
+- **No default caption colours.** Captions are never purple (or any
+  invented colour) by default: the caption accent is the reference's
+  measured accent, on a white/neutral base unless the reference shows
+  otherwise. See `skills/captions/SKILL.md`.
 - **Native 4K, never upscaled.** Render natively at 3840x2160 (16:9) or
   2160x3840 (9:16). Plates, mattes, overlays and type are built at that
   resolution; a 1080p asset scaled up to 4K is a fail.

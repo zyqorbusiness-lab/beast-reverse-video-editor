@@ -7,6 +7,16 @@ description: Word-by-word animated captions for talking-head and voiceover clips
 
 Ground truth: `docs/reference-analysis/02-barsol-podcast-captions.md`.
 
+## Strict rule (owner, 2026-12-01)
+
+Caption style comes ONLY from the Instagram reference reel picked for the
+edit: colours, fonts, sizes, placement and animation are measured from it
+(`docs/reference-analysis/`). Never invent a caption style and never
+default to purple (or any) captions - the accent is the reference's
+measured accent, on a white/neutral base unless the reference shows
+otherwise. If no reference is fixed for the edit, ask the owner before
+styling captions.
+
 ## Timing source
 
 Word timings come from a transcript with word-level timestamps (any local

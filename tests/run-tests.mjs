@@ -20,10 +20,10 @@ for (const t of ['tools/preflight.sh', 'tools/extract_reference.sh',
   check(`${t} exists`, existsSync(t));
 }
 
-// 2. All twelve skills present with frontmatter
+// 2. All thirteen skills present with frontmatter
 const skills = ['rea-video', 'video-reverse-engineering', 'reference-deconstruction',
   'colour-theory', 'kinetic-typography', 'captions', 'motion-graphics',
-  'audio-sync', 'edit-planning', 'asset-sourcing', 'deterministic-render',
+  'audio-sync', 'sound-design', 'edit-planning', 'asset-sourcing', 'deterministic-render',
   'qa-and-delivery'];
 for (const s of skills) {
   const p = `skills/${s}/SKILL.md`;
