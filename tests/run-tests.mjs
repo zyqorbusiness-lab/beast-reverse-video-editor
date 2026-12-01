@@ -224,6 +224,19 @@ for (const f of ['README.md', 'docs/WORKFLOW.md', 'docs/inspiration-board.md', '
 check('captions: measurement source is the reference chosen for this video',
   /Instagram reference chosen for this video/i.test(cap));
 
+// 4e. START-HERE.md: entry file for agents (owner, 2026-12-01)
+check('START-HERE.md exists', existsSync('START-HERE.md'));
+const sh = existsSync('START-HERE.md') ? readFileSync('START-HERE.md', 'utf8') : '';
+check('START-HERE: states per-video Instagram reference rule and asks owner when unclear',
+  /every video follows its own Instagram reference/i.test(sh) && /unclear/i.test(sh) && /ask the owner/i.test(sh));
+check('START-HERE: no fixed Instagram reference or Pinterest look fallback',
+  !/fixed Instagram reference/i.test(sh) && /Pinterest is not a look source/i.test(sh) && !/\bBorrow:/i.test(sh));
+check('START-HERE: lists reading order and every top-level folder',
+  ['README.md','docs/WORKFLOW.md','SKILLS.md','skills/','docs/','tools/','examples/','rea_video/','tests/'].every(x => sh.includes('`' + x + '`')));
+check('START-HERE: treats inspiration board as historical only',
+  /inspiration-board\.md`[^\n]*Historical record only/i.test(sh));
+check('README points to START-HERE.md', /START-HERE\.md/.test(rd('README.md')));
+
 // 5. No reference footage committed anywhere in the tree
 // mixed_audio.wav is a regenerable synthesized artifact (gitignored), not
 // committed content - exclude it from the no-binaries check.

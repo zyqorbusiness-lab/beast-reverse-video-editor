@@ -1,5 +1,7 @@
 # beast-reverse-video-editor
 
+Agents: read `START-HERE.md` first.
+
 A unified **video reverse-engineering + deterministic recreation** toolkit (16 skills + Python/FFmpeg tools) combining:
 - **`zyqorbusiness-lab/beast-video-editor`** (deterministic code-driven video editing, 11 craft skills, motion tracking, QA sheets, audio-onset sync)
 - **`JuneYaooo/rea-video`** (`rea_video/` forensics engine, `VIDEO.md` layered breakdown, shot classification: live/AI/3D/code, HTML/PDF reports)
