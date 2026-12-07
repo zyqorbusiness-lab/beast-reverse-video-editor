@@ -237,6 +237,17 @@ check('START-HERE: treats inspiration board as historical only',
   /inspiration-board\.md`[^\n]*Historical record only/i.test(sh));
 check('README points to START-HERE.md', /START-HERE\.md/.test(rd('README.md')));
 
+// 4f. Caption hero weight and safe margins (owner review of v6, 2026-12-07)
+const capSkill = rd('skills/captions/SKILL.md');
+check('captions skill: hero uses lighter condensed face at ~190px, width cap 780px',
+  /Bebas Neue/.test(capSkill) && /~190px/.test(capSkill) && /780px of 1080/.test(capSkill));
+check('captions skill: 64px side safe margin applies to every caption element',
+  /Safe margin: 64px \(6%\) on both sides/.test(capSkill) && /connective row wider than/.test(capSkill));
+check('captions skill: safe margin is verified by black-frame bounding box, not by eye',
+  /black frame/.test(capSkill) && /bounding box/.test(capSkill) && />= 64px/.test(capSkill));
+check('captions skill: motion changes under ~1% of pixels are called out as invisible',
+  /smaller than ~1% of pixels/.test(capSkill));
+
 // 5. No reference footage committed anywhere in the tree
 // mixed_audio.wav is a regenerable synthesized artifact (gitignored), not
 // committed content - exclude it from the no-binaries check.

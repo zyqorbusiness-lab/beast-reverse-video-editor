@@ -187,3 +187,27 @@ hard-rendered captions read harsh against the reference):
   not a hard offset shadow. Letter edges themselves stay soft (~1-2px).
 - **Satellites get the same treatment** - same build, same soft halo,
   just smaller and cream.
+
+Hero weight and safe margins (owner review of the v6 test edit, 2026-12-07):
+
+- **Hero caps stay light.** A heavy red all-caps hero reads clumsy next to
+  the reference. Use a lighter condensed face (Bebas Neue, about 0.74x the
+  cap height of Anton at the same size step) at ~190px on a 1080x1920
+  frame, not 210px Anton. Keep the deep red and soft halo unchanged.
+- **Hero width cap: 780px of 1080 (72%).** Longer hero strings ("45
+  MINUTES", "10 SECONDS", "5 MINUTES") shrink to fit. The grow-in start
+  scale is 1.12 (not 1.26) so the first frames also stay inside the margin.
+- **Safe margin: 64px (6%) on both sides** for every caption element:
+  hero, script satellites, white lead-ins and connective rows. A
+  connective row wider than 1080-128px is scaled down as a whole, never
+  clamped off-screen.
+- **Check it by measurement, not by eye.** Render the caption layer over a
+  black frame for every other frame and take the bounding box of pixels
+  above ~60 luma. Whip-blur and flash frames at cuts are exempt (they
+  smear the whole frame by design); everything else must stay >= 64px
+  from the left and right edges.
+- **A motion change smaller than ~1% of pixels will not be seen.** The v6
+  motion-blur ghosts (0.28/0.13 alpha, 4 frames) and 1.2% drift measured
+  0.26% mean pixel change versus v5 on 19 sampled frames: real but below
+  what a reviewer notices. If a motion detail must be visible, make it
+  larger or longer, and compare sampled frames before claiming it.
